@@ -1,0 +1,41 @@
+[0.791s] Invoking command in '/home/prasad/ros2_ws/src/my_first_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/prasad/ros2_ws/build/my_first_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_first_robot build --build-base /home/prasad/ros2_ws/build/my_first_robot/build install --record /home/prasad/ros2_ws/build/my_first_robot/install.log --install-scripts $base/lib/my_first_robot --single-version-externally-managed install_data
+[1.011s] running egg_info
+[1.011s] creating ../../build/my_first_robot/my_first_robot.egg-info
+[1.026s] writing ../../build/my_first_robot/my_first_robot.egg-info/PKG-INFO
+[1.026s] writing dependency_links to ../../build/my_first_robot/my_first_robot.egg-info/dependency_links.txt
+[1.027s] writing entry points to ../../build/my_first_robot/my_first_robot.egg-info/entry_points.txt
+[1.027s] writing requirements to ../../build/my_first_robot/my_first_robot.egg-info/requires.txt
+[1.027s] writing top-level names to ../../build/my_first_robot/my_first_robot.egg-info/top_level.txt
+[1.027s] writing manifest file '../../build/my_first_robot/my_first_robot.egg-info/SOURCES.txt'
+[1.059s] reading manifest file '../../build/my_first_robot/my_first_robot.egg-info/SOURCES.txt'
+[1.060s] writing manifest file '../../build/my_first_robot/my_first_robot.egg-info/SOURCES.txt'
+[1.060s] running build
+[1.060s] running build_py
+[1.061s] creating /home/prasad/ros2_ws/build/my_first_robot/build
+[1.061s] creating /home/prasad/ros2_ws/build/my_first_robot/build/lib
+[1.061s] creating /home/prasad/ros2_ws/build/my_first_robot/build/lib/my_first_robot
+[1.061s] copying my_first_robot/__init__.py -> /home/prasad/ros2_ws/build/my_first_robot/build/lib/my_first_robot
+[1.061s] copying my_first_robot/timer_node.py -> /home/prasad/ros2_ws/build/my_first_robot/build/lib/my_first_robot
+[1.061s] copying my_first_robot/hello_node.py -> /home/prasad/ros2_ws/build/my_first_robot/build/lib/my_first_robot
+[1.061s] running install
+[1.069s] running install_lib
+[1.086s] creating /home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot
+[1.086s] copying /home/prasad/ros2_ws/build/my_first_robot/build/lib/my_first_robot/__init__.py -> /home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot
+[1.086s] copying /home/prasad/ros2_ws/build/my_first_robot/build/lib/my_first_robot/timer_node.py -> /home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot
+[1.086s] copying /home/prasad/ros2_ws/build/my_first_robot/build/lib/my_first_robot/hello_node.py -> /home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot
+[1.086s] byte-compiling /home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot/__init__.py to __init__.cpython-312.pyc
+[1.086s] byte-compiling /home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot/timer_node.py to timer_node.cpython-312.pyc
+[1.087s] byte-compiling /home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot/hello_node.py to hello_node.cpython-312.pyc
+[1.087s] running install_data
+[1.087s] creating /home/prasad/ros2_ws/install/my_first_robot/share/ament_index
+[1.087s] creating /home/prasad/ros2_ws/install/my_first_robot/share/ament_index/resource_index
+[1.087s] creating /home/prasad/ros2_ws/install/my_first_robot/share/ament_index/resource_index/packages
+[1.087s] copying resource/my_first_robot -> /home/prasad/ros2_ws/install/my_first_robot/share/ament_index/resource_index/packages
+[1.087s] copying package.xml -> /home/prasad/ros2_ws/install/my_first_robot/share/my_first_robot
+[1.087s] running install_egg_info
+[1.104s] Copying ../../build/my_first_robot/my_first_robot.egg-info to /home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot-0.0.0-py3.12.egg-info
+[1.105s] running install_scripts
+[1.210s] Installing hello_node script to /home/prasad/ros2_ws/install/my_first_robot/lib/my_first_robot
+[1.211s] Installing timer_node script to /home/prasad/ros2_ws/install/my_first_robot/lib/my_first_robot
+[1.211s] writing list of installed files to '/home/prasad/ros2_ws/build/my_first_robot/install.log'
+[1.257s] Invoked command in '/home/prasad/ros2_ws/src/my_first_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/prasad/ros2_ws/build/my_first_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_first_robot build --build-base /home/prasad/ros2_ws/build/my_first_robot/build install --record /home/prasad/ros2_ws/build/my_first_robot/install.log --install-scripts $base/lib/my_first_robot --single-version-externally-managed install_data

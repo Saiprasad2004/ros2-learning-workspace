@@ -1,0 +1,19 @@
+[1.619s] Invoking command in '/home/prasad/ros2_ws/src/my_robot_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/prasad/ros2_ws/build/my_robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/prasad/ros2_ws/install/my_robot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_description build --build-base /home/prasad/ros2_ws/build/my_robot_description/build install --record /home/prasad/ros2_ws/build/my_robot_description/install.log --install-scripts $base/lib/my_robot_description --single-version-externally-managed install_data
+[1.872s] running egg_info
+[1.889s] writing ../../build/my_robot_description/my_robot_description.egg-info/PKG-INFO
+[1.890s] writing dependency_links to ../../build/my_robot_description/my_robot_description.egg-info/dependency_links.txt
+[1.890s] writing requirements to ../../build/my_robot_description/my_robot_description.egg-info/requires.txt
+[1.890s] writing top-level names to ../../build/my_robot_description/my_robot_description.egg-info/top_level.txt
+[1.927s] reading manifest file '../../build/my_robot_description/my_robot_description.egg-info/SOURCES.txt'
+[1.928s] writing manifest file '../../build/my_robot_description/my_robot_description.egg-info/SOURCES.txt'
+[1.928s] running build
+[1.928s] running build_py
+[1.928s] running install
+[1.934s] running install_lib
+[1.953s] running install_data
+[1.953s] running install_egg_info
+[1.971s] removing '/home/prasad/ros2_ws/install/my_robot_description/lib/python3.12/site-packages/my_robot_description-0.0.0-py3.12.egg-info' (and everything under it)
+[1.972s] Copying ../../build/my_robot_description/my_robot_description.egg-info to /home/prasad/ros2_ws/install/my_robot_description/lib/python3.12/site-packages/my_robot_description-0.0.0-py3.12.egg-info
+[1.973s] running install_scripts
+[2.093s] writing list of installed files to '/home/prasad/ros2_ws/build/my_robot_description/install.log'
+[2.149s] Invoked command in '/home/prasad/ros2_ws/src/my_robot_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/prasad/ros2_ws/build/my_robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/prasad/ros2_ws/install/my_robot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_description build --build-base /home/prasad/ros2_ws/build/my_robot_description/build install --record /home/prasad/ros2_ws/build/my_robot_description/install.log --install-scripts $base/lib/my_robot_description --single-version-externally-managed install_data
