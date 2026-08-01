@@ -1,5 +1,0 @@
-  File "/home/prasad/ros2_ws/install/my_first_robot/lib/python3.12/site-packages/my_first_robot/publisher_node.py", line 13
-    10
-    ^^^
-SyntaxError: invalid syntax. Perhaps you forgot a comma?
-

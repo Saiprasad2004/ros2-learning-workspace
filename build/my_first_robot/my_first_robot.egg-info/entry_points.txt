@@ -1,7 +1,0 @@
-[console_scripts]
-add_two_ints_client = my_first_robot.add_two_ints_client:main
-add_two_ints_server = my_first_robot.add_two_ints_server:main
-hello_node = my_first_robot.hello_node:main
-publisher_node = my_first_robot.publisher_node:main
-subscriber_node = my_first_robot.subscriber_node:main
-timer_node = my_first_robot.timer_node:main
